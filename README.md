@@ -24,12 +24,14 @@ Sourced from Gapminder (2000–2022), including:
 The dataset contains ~2,800 country-year observations.
 
 ⚙️ Methodology
-Data Preparation
+
+a) Data Preparation
 - Reshaped datasets from wide → long format
 - Merged datasets on country and year
 - Removed missing and invalid values
 - Applied log transformation to GDP
-Analysis
+  
+b) Analysis
 - Exploratory data analysis (distributions, relationships)
 - Correlation analysis
 - Regression modelling: OLS regression, Log-linear model, Country fixed-effects model

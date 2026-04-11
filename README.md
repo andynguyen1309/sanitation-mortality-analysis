@@ -56,3 +56,5 @@ b) Analysis
 ## 🛠️ Tools Used
 - Python (pandas, numpy, statsmodels)
 - Data visualization (matplotlib, seaborn)
+
+This project was adapted from a university team assignment and rebuilt independently as a portfolio project. The GitHub version reflects a cleaned, individual presentation of the analysis.
